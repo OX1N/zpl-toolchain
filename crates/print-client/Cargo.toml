@@ -17,6 +17,7 @@ tcp = ["dep:socket2"]
 serde = ["dep:serde"]
 usb = ["dep:nusb", "dep:futures-lite"]
 serial = ["dep:serialport"]
+discovery = []
 
 [dependencies]
 thiserror = { workspace = true }

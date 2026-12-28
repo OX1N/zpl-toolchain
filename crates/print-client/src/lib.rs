@@ -36,6 +36,9 @@ pub use usb::UsbPrinter;
 use std::ops::ControlFlow;
 use std::time::{Duration, Instant};
 
+#[cfg(feature = "discovery")] 
+pub mod discovery;
+
 // ── Traits ──────────────────────────────────────────────────────────────
 
 /// Send data to a printer. All transports implement this.
